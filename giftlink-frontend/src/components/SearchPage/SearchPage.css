@@ -24,3 +24,12 @@
 }
 
 /* Additional placeholders for tasks 6 to 10 */
+
+.search-input { border-radius: 20px; padding: 10px 16px; }
+.search-button { border-radius: 20px; padding: 8px 24px; }
+.dropdown-filter { border-radius: 8px; }
+.age-range-slider { width: 100%; }
+.search-results-card { transition: transform 0.2s, box-shadow 0.2s; }
+.search-results-card:hover { transform: translateY(-4px); box-shadow: 0 6px 16px rgba(0,0,0,0.15); }
+.search-results-card img { height: 220px; object-fit: cover; }
+.no-results-alert { text-align: center; }
